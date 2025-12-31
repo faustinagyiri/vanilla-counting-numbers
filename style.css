@@ -1,0 +1,31 @@
+.container {
+  width: 300px;
+  height: fit-content;
+  background: cadetblue;
+  border-radius: 0.8rem;
+}
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+}
+h1 {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  color: #f29;
+  display: flex;
+  justify-content: center;
+}
+.btn {
+  padding: 0.6rem;
+  border-radius: 0.6rem;
+  background-color: dodgerblue;
+  margin-left: 0.5rem;
+  margin-bottom: 2rem;
+}
+span {
+  font-size: xx-large;
+  display: flex;
+  justify-content: center;
+}
